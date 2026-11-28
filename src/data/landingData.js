@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assetUrl';
+
 export const NAV_LINKS = [
   { href: '#proyecto', label: 'Proyecto' },
   { href: '#areas', label: 'Áreas comunes' },
@@ -52,21 +54,21 @@ export const TYPOLOGIES = [
   {
     id: '2d',
     label: '2 dormitorios',
-    src: '/assets/2dorm.png',
+    src: assetUrl('assets/2dorm.png'),
     alt: 'Plano de departamento de 2 dormitorios',
     brochureUrl: 'https://drive.google.com/',
   },
   {
     id: '3d',
     label: '3 dormitorios',
-    src: '/assets/tipologia-3-dormitorios.png',
+    src: assetUrl('assets/tipologia-3-dormitorios.png'),
     alt: 'Plano de departamento de 3 dormitorios',
     brochureUrl: 'https://drive.google.com/',
   },
   {
     id: 'duplex',
     label: 'Dúplex',
-    src: '/assets/tipologia-duplex.png',
+    src: assetUrl('assets/tipologia-duplex.png'),
     alt: 'Plano de departamento dúplex',
     brochureUrl: 'https://drive.google.com/',
   },
@@ -75,7 +77,7 @@ export const TYPOLOGIES = [
 export const LOCATION_INFO = {
   mapsUrl:
     'https://www.google.com/maps/place/Jr.+Rep%C3%BAblica+del+L%C3%ADbano+161,+Lima+15023/@-12.0833132,-76.9790447,17z',
-  mapImageSrc: '/assets/mapa-atenas.png',
+  mapImageSrc: assetUrl('assets/mapa-atenas.png'),
   mapImageAlt: 'Mapa de ubicación del proyecto Atenas en Jr. República del Líbano 161, Surco',
 };
 

@@ -1,4 +1,5 @@
 import { PROJECT_FACTS } from '../data/landingData';
+import { assetUrl } from '../utils/assetUrl';
 
 export default function AboutSection() {
   return (
@@ -9,7 +10,7 @@ export default function AboutSection() {
       <div>
         <a className="mb-6 inline-flex items-center" href="#" aria-label="Atenas, inicio">
           <img
-            src="/assets/atenaslogo color.png"
+            src={assetUrl('assets/atenaslogo color.png')}
             alt="Atenas"
             className="max-h-[34px] w-[112px] object-contain object-left sm:max-h-[42px] sm:w-[clamp(105px,12vw,155px)]"
           />
@@ -35,7 +36,7 @@ export default function AboutSection() {
       </div>
 
       <img
-        src="/assets/Layer 5.png"
+        src={assetUrl('assets/Layer 5.png')}
         alt="Plano del edificio Atenas"
         className="w-full max-w-[170px] justify-self-center object-contain opacity-80 sm:max-w-[220px]"
       />

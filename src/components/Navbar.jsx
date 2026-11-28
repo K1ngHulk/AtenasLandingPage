@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { NAV_LINKS } from '../data/landingData';
+import { assetUrl } from '../utils/assetUrl';
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -21,7 +22,7 @@ export default function Navbar() {
     <header className="absolute inset-x-0 top-0 z-20 flex h-[66px] items-center justify-between border-b border-white/21 px-[5%] text-white md:h-[70px] md:px-[6%] lg:h-[78px]">
       <a className="inline-flex shrink-0 items-center" href="#" aria-label="Atenas, inicio">
         <img
-          src="/assets/atenaslogo.png"
+          src={assetUrl('assets/atenaslogo.png')}
           alt="Atenas"
           className="max-h-[34px] w-[112px] object-contain object-left sm:max-h-[42px] sm:w-[clamp(105px,12vw,155px)]"
         />

@@ -1,10 +1,11 @@
+import { assetUrl } from '../utils/assetUrl';
+
 export default function Hero() {
   return (
     <section
       className="relative grid h-[82svh] min-h-[540px] max-h-[1000px] place-items-center bg-cover bg-center bg-no-repeat p-0 text-center text-white sm:h-svh sm:min-h-[650px]"
       style={{
-        backgroundImage:
-          "linear-gradient(rgba(23, 23, 23, 0.31), rgba(23, 23, 23, 0.19)), url('/assets/atenasheader.png')",
+        backgroundImage: `linear-gradient(rgba(23, 23, 23, 0.31), rgba(23, 23, 23, 0.19)), url('${assetUrl('assets/atenasheader.png')}')`,
       }}
     >
       <div className="px-5 pt-[90px] pb-5">
@@ -20,4 +21,3 @@ export default function Hero() {
     </section>
   );
 }
-

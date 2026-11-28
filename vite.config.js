@@ -87,6 +87,11 @@ function localContactApiPlugin() {
   };
 }
 
+const base =
+  process.env.VITE_BASE_PATH ||
+  (process.env.GITHUB_ACTIONS ? '/AtenasLandingPage/' : '/');
+
 export default defineConfig({
+  base,
   plugins: [react(), tailwindcss(), localContactApiPlugin()],
 });
