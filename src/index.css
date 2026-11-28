@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #f2f0ed;
+  --color-salmon: #d7a99d;
+  --color-coral: #ce9485;
+  --color-dark: #252522;
+  --color-muted: #77736f;
+  --color-sand: #e9e5e1;
+  --color-surface: #ebe7e2;
+  --color-fact: #dedbd7;
+  --color-footer: #262523;
+  --font-sans: "Jost", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-dark);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  select {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-coral);
+    outline-offset: 4px;
+  }
+}
+
+@keyframes marquee-right {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes marquee-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.carousel-track-animate-right {
+  animation: marquee-right 100s linear infinite;
+}
+
+.carousel-track-animate-left {
+  animation: marquee-left 100s linear infinite;
+}
+
+@media (max-width: 640px) {
+  .carousel-track-animate-right,
+  .carousel-track-animate-left {
+    animation-duration: 75s;
+  }
+}
+
+.carousel-wrap:hover .carousel-marquee,
+.carousel-wrap:focus-within .carousel-marquee,
+.carousel-wrap.is-paused .carousel-marquee {
+  animation-play-state: paused;
+}
+
+@keyframes pin-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.map-pin-enter {
+  animation: pin-fade 0.22s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .carousel-marquee {
+    animation: none !important;
+    transform: none !important;
+  }
+  .map-pin-enter {
+    animation: none !important;
+  }
+}
+
